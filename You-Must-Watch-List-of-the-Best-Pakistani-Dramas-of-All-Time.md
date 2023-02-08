@@ -1,0 +1,17 @@
+Pakistani dramas, also known as “Pakistani serials” or “Urdu dramas”, have gained a huge following in recent years, not only in Pakistan but also internationally. These dramas often tackle important social issues and offer a glimpse into Pakistani culture and daily life. They are not just a source of entertainment, but also a reflection of the society and its values.
+
+Here are some of the [best Pakistani dramas](https://trendpickle.com/best-pakistani-dramas-of-all-time) that you should definitely check out:
+
+**Humsafar**: This drama, which was aired in 2011, follows the story of Khirad and Ashar, and their complicated relationship. It deals with themes of love, betrayal and class differences. Starring Mahira Khan and Fawad Khan, “Humsafar” was a huge success both in Pakistan and abroad. The drama was written by the famous novelist Farhat Ishtiaq and directed by Sarmad Khoosat. The drama received positive reviews from both critics and audiences, and it is considered one of the best Pakistani dramas of all time.
+
+**Zindagi Gulzar Hai**: Another drama that deals with the theme of love, this time between Kashaf and Zaroon. The show explores their different backgrounds and how their love story unfolds. The drama stars Sanam Saeed and Fawad Khan. Written by Umera Ahmed, the drama was also directed by Sarmad Khoosat and was widely acclaimed for its strong performances, direction, and its depiction of the complexities of human relationships.
+
+**Daam**: This drama deals with the issue of economic inequality and the struggles of working women. The story follows Aarzoo, a strong and independent woman who fights for her rights and those of her family. The drama stars Sanam Baloch and Adeel Hussain. Written by Umera Ahmed and directed by Mehreen Jabbar, the drama was praised for its strong performances and for shedding light on the struggles of working women in Pakistan.
+
+**Sadqay Tumharay**: This is a story of Shano, a girl who is forced to marry her cousin, and how she falls in love with him. The drama deals with themes of love, family, and tradition. The drama is starring Mahira Khan and Humayun Saeed. Written by Khalil-ur-Rehman Qamar and directed by Ehteshamuddin, the drama was widely acclaimed for its strong performances and its depiction of the societal pressure faced by women in Pakistan.
+
+**Pyar Ke Sadqay**: This drama revolves around the love story of Abdullah and Mahjabeen. The show deals with the issues of love, family, and societal pressure and expectations. The drama stars Yumna Zaidi and Bilal Abbas Khan. Written by Zanjabeel Asim and directed by Farooq Rind, the drama was praised for its performances and its depiction of the societal pressure faced by young couples in Pakistan.
+
+These dramas will not only entertain you but also give you an insight into Pakistani culture and society. They are the perfect example of how Pakistani dramas have evolved over the years, from the typical saas-bahu dramas to more complex stories that deal with real-life issues. They have become a window to the Pakistani society and its values, and they have a huge following in Pakistan and around the world. With their strong performances, direction, and writing, these dramas are a must-watch for anyone who wants to understand Pakistani culture and society.
+
+You can also check [best pakistani movies](https://trendpickle.com/best-pakistani-movies-of-all-time-list) of all time.
