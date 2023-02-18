@@ -1,7 +1,7 @@
 Indian web series have taken the entertainment industry by storm, and with good reason. From compelling stories and impressive acting to the convenience of streaming, web series have become a go-to source of entertainment for many people. Here are 10 of the [best Indian web series](https://trendpickle.com/list-of-top-indian-web-series-all-time) that you simply can’t miss:
 
 
-**Sacred Games **– This gritty crime thriller series is based on Vikram Chandra’s novel of the same name. The story follows a police officer and a gangster as they play a deadly cat-and-mouse game in Mumbai’s criminal underworld.
+**Sacred Games**– This gritty crime thriller series is based on Vikram Chandra’s novel of the same name. The story follows a police officer and a gangster as they play a deadly cat-and-mouse game in Mumbai’s criminal underworld.
 
 **Mirzapur**– Set in the lawless city of Mirzapur, this series follows the lives of two brothers who get embroiled in the world of crime, violence and politics. With a talented cast, this series is a must-watch.
 
